@@ -7,7 +7,7 @@
 <!--START_SECTION:waka-->
 
 ```python
-From: 28 February 2025 - To: 07 December 2026
+From: 28 February 2025 - To: 08 December 2026
 
 Total Time: 836 hrs 7 mins
 
